@@ -1,0 +1,205 @@
+/* ملف التنسيقات CSS — غيّري القيم المشروحة لتعديل الشكل. */
+
+/* هنا تبدأ متغيرات الألوان العامة. */
+:root{
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --navy:#1f3047;
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --navy2:#2f4663;
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --gold:#b5965a;
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --cream:#f7f4ee;
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --white:#fff;
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --text:#26313d;
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --muted:#6d7782;
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --danger:#a94b4b;
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --success:#3f765d;
+/* غيّري القيمة بعد : لتغيير هذا اللون أو القياس. */
+  --line:#e5e0d7;
+/* نهاية تنسيق العنصر السابق. */
+}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+*{box-sizing:border-box}
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+body{
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+  margin:0; min-height:100vh; background:
+/* يحدد شكل وتنسيق هذا الجزء. */
+  linear-gradient(135deg,#fffaf6 0%,#f1dfd0 48%,#d4a17c 100%);
+/* غيّري اسم الخط هنا. */
+  font-family:Tahoma,Arial,sans-serif;color:var(--text);
+/* نهاية تنسيق العنصر السابق. */
+}
+/* غيّري الأرقام هنا لتعديل المسافة داخل العنصر. */
+.container{max-width:850px;margin:auto;padding:24px 16px}
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+.card{
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+  background:rgba(255,255,255,.96); border:1px solid var(--line);
+/* غيّري الأرقام هنا لتعديل المسافة داخل العنصر. */
+  border-radius:20px;padding:28px;margin-top:18px;
+/* يحدد شكل وتنسيق هذا الجزء. */
+  box-shadow:0 12px 35px rgba(31,48,71,.08)
+/* نهاية تنسيق العنصر السابق. */
+}
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+.header{
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+/* غيّري الأرقام هنا لتعديل المسافة داخل العنصر. */
+  color:#fff;text-align:center;border-radius:22px;padding:32px 20px;
+/* يحدد شكل وتنسيق هذا الجزء. */
+  box-shadow:0 12px 30px rgba(31,48,71,.18)
+/* نهاية تنسيق العنصر السابق. */
+}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.header .symbol{font-size:24px;color:#e0c98f;margin-bottom:10px}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.header h1{margin:0 0 10px;font-size:clamp(23px,5vw,34px)}
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+.header p{margin:6px 0;color:#eef2f6;line-height:1.9}
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+.badge{
+/* غيّري الأرقام هنا لتعديل المسافة داخل العنصر. */
+  display:inline-block;margin-top:12px;padding:6px 14px;border:1px solid #ffffff45;
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+  border-radius:30px;font-size:12px;color:#f4ead4
+/* نهاية تنسيق العنصر السابق. */
+}
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+h2{color:var(--navy);margin-top:0}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+.intro{line-height:2;color:var(--muted)}
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+label{display:block;font-weight:bold;margin:18px 0 8px;color:var(--navy)}
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+input{
+/* غيّري الأرقام هنا لتعديل المسافة داخل العنصر. */
+  width:100%;padding:14px;border:1px solid #d9d4ca;border-radius:12px;
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+  font:inherit;font-size:16px;outline:none
+/* نهاية تنسيق العنصر السابق. */
+}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(181,150,90,.12)}
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+button{
+/* غيّري الأرقام هنا لتعديل المسافة داخل العنصر. */
+  border:0;border-radius:12px;padding:13px 18px;font:inherit;font-weight:bold;
+/* يحدد شكل وتنسيق هذا الجزء. */
+  cursor:pointer
+/* نهاية تنسيق العنصر السابق. */
+}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+.primary{background:var(--navy);color:#fff}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+.primary:hover{background:#17263a}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+.secondary{background:#eee9df;color:var(--navy)}
+/* يحدد شكل وتنسيق هذا الجزء. */
+button:disabled{opacity:.45;cursor:not-allowed}
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+.actions{display:flex;gap:10px;margin-top:20px}
+/* يحدد شكل وتنسيق هذا الجزء. */
+.actions button{flex:1}
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+.notice{
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+  margin-top:18px;background:#fbf8f0;border:1px solid #eadfca;
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+  border-radius:12px;padding:13px 15px;font-size:13px;line-height:1.9;color:#665536
+/* نهاية تنسيق العنصر السابق. */
+}
+/* يحدد شكل وتنسيق هذا الجزء. */
+.hidden{display:none!important}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.stats{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+.progress{height:8px;background:#ebe7df;border-radius:20px;overflow:hidden;margin:13px 0 22px}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+.progress>div{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--navy2));transition:.2s}
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+.qmeta{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:12px}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.section{background:#f1eee8;color:var(--navy);border-radius:30px;padding:7px 12px;font-size:12px}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+.timer{font-weight:bold;color:var(--danger)}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.question{font-size:21px;line-height:2;font-weight:bold;color:var(--navy);margin:15px 0}
+/* غيّري الرقم هنا لتعديل المسافة بين العناصر. */
+.options{display:grid;gap:11px}
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+.option{
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+  width:100%;text-align:right;background:#fff;border:1.5px solid #ddd7cd;
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+  color:var(--text);padding:15px;border-radius:13px;font-size:16px;line-height:1.7
+/* نهاية تنسيق العنصر السابق. */
+}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+.option:hover{border-color:var(--gold);background:#fdfbf7}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+.option.selected{border-color:var(--navy);background:#eef2f6;color:var(--navy);font-weight:bold}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.small{font-size:12px;color:var(--muted);line-height:1.8;margin-top:15px}
+/* يحدد شكل وتنسيق هذا الجزء. */
+.result{text-align:center}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.score{font-size:52px;font-weight:bold;color:var(--navy);margin:12px}
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+.message{line-height:2;color:var(--muted)}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.status{margin-top:16px;padding:12px;border-radius:12px;background:#f3f5f7;font-size:13px;line-height:1.8}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.footer{text-align:center;color:#8a8d91;font-size:11px;padding:20px}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+.error{color:var(--danger);font-size:13px;margin-top:12px}
+/* هذه القواعد تطبق على الشاشات الصغيرة. */
+@media(max-width:520px){
+/* غيّري الأرقام هنا لتعديل المسافة داخل العنصر. */
+  .container{padding:12px}.card{padding:19px}.header{padding:25px 15px}
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+  .question{font-size:19px}.actions{flex-direction:column}
+/* نهاية تنسيق العنصر السابق. */
+}
+
+
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+.site-footer{
+/* يحدد شكل وتنسيق هذا الجزء. */
+  text-align:center;
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+  margin:28px 0 10px;
+/* غيّري الأرقام هنا لتعديل المسافة داخل العنصر. */
+  padding:18px 10px 8px;
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+  color:#6f6556;
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+  font-size:13px;
+/* يحدد شكل وتنسيق هذا الجزء. */
+  line-height:2;
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+  border-top:1px solid rgba(176,145,83,.35);
+/* نهاية تنسيق العنصر السابق. */
+}
+/* يبدأ تنسيق العنصر المذكور في السطر التالي. */
+.site-footer .designer{
+/* غيّري الأرقام هنا لتعديل المسافة خارج العنصر. */
+  margin-top:2px;
+/* غيّري اللون أو الحدود هنا حسب الحاجة. */
+  color:#8b6b2f;
+/* غيّري الرقم هنا لتكبير أو تصغير الخط. */
+  font-size:12px;
+/* نهاية تنسيق العنصر السابق. */
+}
+
+/* تذييل رسمي واضح وقريب من نهاية المحتوى. */
+.site-footer{display:block!important;max-width:850px;margin:18px auto 10px!important;padding:14px 10px 6px!important;color:#6d7782!important;font-size:14px!important;line-height:1.8!important;text-align:center!important;border-top:1px solid rgba(181,150,90,.45)!important;}
+.site-footer .designer{display:block!important;margin-top:2px;color:#8b6b2f!important;font-size:13px!important;font-weight:bold;}
+.footer{padding:14px 10px!important;font-size:12px!important;}
